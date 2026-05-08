@@ -1,0 +1,1360 @@
+Linux 6.12.85 (monoceros) 	05/08/2026 	_x86_64_	(8 CPU)
+
+06:04:12 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:14 PM     all     68.59      0.00      9.53     19.12      0.00      2.76
+
+06:04:12 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:14 PM   3702.50      0.00   3702.50      0.00      0.00 262916.00      0.00
+
+06:04:12 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:14 PM   5800432   6467696    945672     11.81    147756    974476   3125252     18.13   1254008    329480         0
+
+06:04:14 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:16 PM     all     69.72      0.00      8.79     17.78      0.00      3.71
+
+06:04:14 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:16 PM   4277.50      0.00   4277.50      0.00      0.00 131172.00      0.00
+
+06:04:14 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:16 PM   5826444   6493756    919552     11.49    147796    974500   3125208     18.13   1301312    329512         0
+
+06:04:16 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:18 PM     all     74.36      0.00      5.27     16.80      0.00      3.57
+
+06:04:16 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:18 PM   4168.50      0.00   4168.50      0.00      0.00    100.00      0.00
+
+06:04:16 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:18 PM   5788672   6456016    957344     11.96    147828    974384   3125212     18.13   1338060    329552         0
+
+06:04:18 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:20 PM     all     74.39      0.00      3.57     18.41      0.00      3.63
+
+06:04:18 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:20 PM   4092.00      0.00   4092.00      0.00      0.00     72.00      0.00
+
+06:04:18 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:20 PM   5793676   6461052    952452     11.90    147860    974252   3125080     18.13   1337848    329584         0
+
+06:04:20 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:22 PM     all     70.56      0.00      8.47     18.08      0.00      2.89
+
+06:04:20 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:22 PM   3606.00      0.00   3606.00      0.00      0.00 131156.00      0.00
+
+06:04:20 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:22 PM   5798256   6465676    947816     11.84    147892    974188   3135764     18.20   1328124    329616         0
+
+06:04:22 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:24 PM     all     69.84      0.00      8.40     14.86      0.00      6.90
+
+06:04:22 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:24 PM   3686.50      0.00   3686.50      0.00      0.00 131164.00      0.00
+
+06:04:22 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:24 PM   5844068   6511540    901904     11.27    147932    974252   3141468     18.23   1245920    329656         0
+
+06:04:24 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:26 PM     all     69.13      0.00      8.70     20.35      0.00      1.82
+
+06:04:24 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:26 PM   2713.50      0.00   2713.50      0.00      0.00 131152.00      0.00
+
+06:04:24 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:26 PM   5916992   6584492    828956     10.35    147956    974256   3125148     18.13   1224972    329684         0
+
+06:04:26 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:28 PM     all     73.25      0.00      5.39     18.80      0.00      2.57
+
+06:04:26 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:28 PM   2979.00      0.00   2979.00      0.00      0.00 131148.00      0.00
+
+06:04:26 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:28 PM   5926776   6594356    818980     10.23    147988    974256   3125212     18.13   1208264    329716         0
+
+06:04:28 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:30 PM     all     75.12      0.00      2.88     20.69      0.00      1.31
+
+06:04:28 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:30 PM   2826.50      0.00   2826.50      0.00      0.00    100.00      0.00
+
+06:04:28 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:30 PM   6000036   6667652    745772      9.32    148020    974196   3125148     18.13   1080136    329752         0
+
+06:04:30 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:32 PM     all     75.78      0.00      2.25     21.91      0.00      0.06
+
+06:04:30 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:32 PM   2323.50      0.00   2323.50      0.00      0.00     96.00      0.00
+
+06:04:30 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:32 PM   6012112   6679772    733608      9.16    148052    974196   3135896     18.20   1090512    329784         0
+
+06:04:32 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:34 PM     all     75.99      0.00      1.50     12.66      0.00      9.84
+
+06:04:32 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:34 PM   1551.50      0.00   1551.50      0.00      0.00     68.00      0.00
+
+06:04:32 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:34 PM   6030688   6698376    714956      8.93    148084    974260   3125224     18.13   1087220    329816         0
+
+06:04:34 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:36 PM     all     76.25      0.00      1.82     10.09      0.00     11.84
+
+06:04:34 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:36 PM   3199.50      0.00   3199.50      0.00      0.00     60.00      0.00
+
+06:04:34 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:36 PM   6037244   6704956    708420      8.85    148100    974264   3125224     18.13   1091192    329836         0
+
+06:04:36 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:38 PM     all     76.05      0.00      2.56     19.57      0.00      1.81
+
+06:04:36 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:38 PM   3552.50      0.00   3552.50      0.00      0.00     84.00      0.00
+
+06:04:36 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:38 PM   6054172   6721920    691256      8.63    148132    974392   3125288     18.13   1095516    329868         0
+
+06:04:38 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:40 PM     all     75.84      0.00      2.38     21.40      0.00      0.38
+
+06:04:38 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:40 PM   3152.00      0.00   3152.00      0.00      0.00    124.00      0.00
+
+06:04:38 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:40 PM   6054176   6721968    691300      8.63    148180    974264   3125224     18.13   1098912    329916         0
+
+06:04:40 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:42 PM     all     76.32      0.00      2.26     19.79      0.00      1.63
+
+06:04:40 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:42 PM   3356.00      0.00   3356.00      0.00      0.00     92.00      0.00
+
+06:04:40 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:42 PM   6052496   6720324    692988      8.66    148212    974200   3137156     18.20   1107928    329948         0
+
+06:04:42 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:44 PM     all     75.95      0.00      2.69     12.65      0.00      8.70
+
+06:04:42 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:44 PM   4740.50      0.00   4740.50      0.00      0.00     96.00      0.00
+
+06:04:42 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:44 PM   6058440   6726300    687028      8.58    148244    974204   3125160     18.13   1106276    329984         0
+
+06:04:44 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:46 PM     all     76.16      0.00      2.32     19.84      0.00      1.69
+
+06:04:44 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:46 PM   3667.00      0.00   3667.00      0.00      0.00     88.00      0.00
+
+06:04:44 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:46 PM   6054744   6722640    690604      8.63    148276    974272   3125224     18.13   1109596    330020         0
+
+06:04:46 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:48 PM     all     76.27      0.00      2.69     18.85      0.00      2.19
+
+06:04:46 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:48 PM   3896.50      0.00   3896.50      0.00      0.00     84.00      0.00
+
+06:04:46 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:48 PM   6049908   6717836    695396      8.69    148308    974272   3125224     18.13   1113332    330052         0
+
+06:04:48 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:50 PM     all     76.52      0.00      2.76     11.80      0.00      8.91
+
+06:04:48 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:50 PM   5300.00      0.00   5300.00      0.00      0.00    112.00      0.00
+
+06:04:48 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:50 PM   6045328   6713296    700068      8.74    148348    974208   3125160     18.13   1116896    330092         0
+
+06:04:50 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:52 PM     all     76.50      0.00      2.88     16.85      0.00      3.76
+
+06:04:50 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:52 PM   4304.00      0.00   4304.00      0.00      0.00    144.00      0.00
+
+06:04:50 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:52 PM   6038952   6706972    706388      8.82    148396    974208   3135908     18.20   1127364    330140         0
+
+06:04:52 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:54 PM     all     76.24      0.00      2.45     19.25      0.00      2.07
+
+06:04:52 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:54 PM   3708.50      0.00   3708.50      0.00      0.00    132.00      0.00
+
+06:04:52 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:54 PM   6039964   6708028    705260      8.81    148444    974272   3125236     18.13   1123068    330188         0
+
+06:04:54 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:56 PM     all     76.26      0.00      2.14     20.41      0.00      1.19
+
+06:04:54 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:56 PM   3671.00      0.00   3671.00      0.00      0.00    184.00      0.00
+
+06:04:54 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:56 PM   6039304   6707432    705940      8.82    148500    974212   3125172     18.13   1126504    330248         0
+
+06:04:56 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:04:58 PM     all     75.91      0.00      2.69     19.21      0.00      2.19
+
+06:04:56 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:04:58 PM   3682.59      0.00   3682.59      0.00      0.00    183.08      0.00
+
+06:04:56 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:04:58 PM   6036076   6704276    708860      8.85    148564    974280   3125236     18.13   1129992    330316         0
+
+06:04:58 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:00 PM     all     75.28      0.00      2.32     18.40      0.00      4.01
+
+06:04:58 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:00 PM   3348.50      0.00   3348.50      0.00      0.00     84.00      0.00
+
+06:04:58 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:00 PM   6033228   6701456    711832      8.89    148596    974216   3125172     18.13   1133980    330348         0
+
+06:05:00 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:02 PM     all     76.68      0.00      2.88     13.23      0.00      7.21
+
+06:05:00 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:02 PM   4977.00      0.00   4977.00      0.00      0.00    112.00      0.00
+
+06:05:00 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:02 PM   6026644   6694912    718400      8.97    148636    974216   3135920     18.20   1143960    330388         0
+
+06:05:02 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:04 PM     all     76.07      0.00      2.51     20.99      0.00      0.44
+
+06:05:02 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:04 PM   3441.00      0.00   3441.00      0.00      0.00    200.00      0.00
+
+06:05:02 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:04 PM   6022192   6690532    720756      9.00    148708    976264   3127220     18.15   1140668    330460         0
+
+06:05:04 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:06 PM     all     75.88      0.00      2.25     21.06      0.00      0.81
+
+06:05:04 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:06 PM   3490.50      0.00   3490.50      0.00      0.00    212.00      0.00
+
+06:05:04 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:06 PM   6026656   6695024    718364      8.97    148764    974220   3125172     18.13   1144192    330520         0
+
+06:05:06 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:08 PM     all     76.00      0.00      2.94     12.84      0.00      8.21
+
+06:05:06 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:08 PM   4935.50      0.00   4935.50      0.00      0.00    136.00      0.00
+
+06:05:06 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:08 PM   6018164   6686592    726712      9.08    148820    974284   3125236     18.13   1147988    330576         0
+
+06:05:08 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:10 PM     all     76.10      0.00      2.20     19.62      0.00      2.08
+
+06:05:08 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:10 PM   3626.50      0.00   3626.50      0.00      0.00    104.00      0.00
+
+06:05:08 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:10 PM   6016212   6684680    728660      9.10    148860    974284   3125236     18.13   1151776    330616         0
+
+06:05:10 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:12 PM     all     76.27      0.00      2.63     20.29      0.00      0.81
+
+06:05:10 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:12 PM   3688.00      3.50   3684.50      0.00     56.00    144.00      0.00
+
+06:05:10 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:12 PM   6005652   6674164    739144      9.23    148900    974288   3136504     18.20   1162164    330660         0
+
+06:05:12 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:14 PM     all     76.11      0.00      2.94     11.88      0.00      9.07
+
+06:05:12 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:14 PM   5332.50      0.00   5332.50      0.00      0.00     72.00      0.00
+
+06:05:12 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:14 PM   6011136   6679752    733576      9.16    148932    974336   3125540     18.14   1159140    330748         0
+
+06:05:14 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:16 PM     all     75.66      0.00      2.63     11.01      0.00     10.70
+
+06:05:14 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:16 PM   5302.50      0.00   5302.50      0.00      0.00    176.00      0.00
+
+06:05:14 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:16 PM   6002416   6671104    742240      9.27    148996    974404   3125604     18.14   1162640    330816         0
+
+06:05:16 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:18 PM     all     76.32      0.00      2.51     17.59      0.00      3.58
+
+06:05:16 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:18 PM   3994.00      0.00   3994.00      0.00      0.00    144.00      0.00
+
+06:05:16 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:18 PM   6010224   6678968    734320      9.17    149052    974340   3125540     18.14   1166144    330872         0
+
+06:05:18 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:20 PM     all     76.10      0.00      2.57     12.23      0.00      9.10
+
+06:05:18 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:20 PM   5330.50      0.00   5330.50      0.00      0.00    100.00      0.00
+
+06:05:18 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:20 PM   5999272   6668048    745268      9.31    149084    974340   3125544     18.14   1169588    330904         0
+
+06:05:20 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:22 PM     all     76.35      0.00      2.95     11.48      0.00      9.22
+
+06:05:20 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:22 PM   5227.50      0.00   5227.50      0.00      0.00    108.00      0.00
+
+06:05:20 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:22 PM   5985160   6653992    759252      9.48    149132    974404   3136624     18.20   1180240    330952         0
+
+06:05:22 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:24 PM     all     75.95      0.00      2.38     19.85      0.00      1.82
+
+06:05:22 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:24 PM   3681.00      0.00   3681.00      0.00      0.00    160.00      0.00
+
+06:05:22 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:24 PM   5986432   6655320    758044      9.47    149196    974332   3125544     18.14   1176920    331008         0
+
+06:05:24 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:26 PM     all     76.10      0.00      2.20     14.72      0.00      6.98
+
+06:05:24 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:26 PM   4782.50      0.00   4782.50      0.00      0.00    164.00      0.00
+
+06:05:24 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:26 PM   5985144   6654096    759240      9.48    149244    974348   3125544     18.14   1180116    331072         0
+
+06:05:26 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:28 PM     all     76.22      0.00      3.06     12.92      0.00      7.80
+
+06:05:26 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:28 PM   5257.00      0.00   5257.00      0.00      0.00    116.00      0.00
+
+06:05:26 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:28 PM   5988716   6657708    755600      9.44    149284    974348   3125548     18.14   1183712    331112         0
+
+06:05:28 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:30 PM     all     75.89      0.00      2.50     11.71      0.00      9.89
+
+06:05:28 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:30 PM   5598.00      0.00   5598.00      0.00      0.00    104.00      0.00
+
+06:05:28 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:30 PM   5981124   6650156    763024      9.53    149324    974476   3125676     18.14   1187364    331152         0
+
+06:05:30 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:32 PM     all     76.15      0.00      2.51     14.63      0.00      6.72
+
+06:05:30 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:32 PM   3952.00      0.00   3952.00      0.00      0.00     96.00      0.00
+
+06:05:30 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:32 PM   5972672   6641748    771436      9.64    149364    974476   3136360     18.20   1197784    331192         0
+
+06:05:32 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:34 PM     all     75.94      0.00      2.76     16.98      0.00      4.32
+
+06:05:32 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:34 PM   4380.50      0.00   4380.50      0.00      0.00    120.00      0.00
+
+06:05:32 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:34 PM   5971804   6640924    772308      9.65    149412    974412   3125612     18.14   1194352    331240         0
+
+06:05:34 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:36 PM     all     75.52      0.00      2.44     20.73      0.00      1.31
+
+06:05:34 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:36 PM   3292.50      0.00   3292.50      0.00      0.00    144.00      0.00
+
+06:05:34 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:36 PM   5971408   6640580    772728      9.65    149460    974352   3125548     18.14   1197764    331292         0
+
+06:05:36 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:38 PM     all     75.91      0.00      2.94     18.46      0.00      2.69
+
+06:05:36 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:38 PM   4302.00      0.00   4302.00      0.00      0.00     72.00      0.00
+
+06:05:36 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:38 PM   5975072   6644276    768932      9.60    149492    974352   3125548     18.14   1201400    331324         0
+
+06:05:38 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:40 PM     all     75.75      0.00      2.44     14.97      0.00      6.83
+
+06:05:38 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:40 PM   4603.00      0.00   4603.00      0.00      0.00    120.00      0.00
+
+06:05:38 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:40 PM   5965112   6634360    778872      9.73    149532    974356   3125548     18.14   1204820    331368         0
+
+06:05:40 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:42 PM     all     76.28      0.00      2.63     18.21      0.00      2.88
+
+06:05:40 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:42 PM   3976.50      0.00   3976.50      0.00      0.00    128.00      0.00
+
+06:05:40 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:42 PM   5950136   6619432    793812      9.92    149580    974356   3136296     18.20   1214752    331416         0
+
+06:05:42 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:44 PM     all     76.05      0.00      2.26     20.93      0.00      0.75
+
+06:05:42 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:44 PM   3536.50      0.00   3536.50      0.00      0.00    140.00      0.00
+
+06:05:42 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:44 PM   5953608   6622960    790320      9.87    149636    974420   3125612     18.14   1211472    331472         0
+
+06:05:44 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:46 PM     all     75.84      0.00      2.63     12.70      0.00      8.82
+
+06:05:44 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:46 PM   5331.00      0.00   5331.00      0.00      0.00    156.00      0.00
+
+06:05:44 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:46 PM   5947900   6617304    795964      9.94    149684    974424   3125612     18.14   1215456    331524         0
+
+06:05:46 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:48 PM     all     76.68      0.00      3.07     10.28      0.00      9.97
+
+06:05:46 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:48 PM   5635.50      0.00   5635.50      0.00      0.00    160.00      0.00
+
+06:05:46 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:48 PM   5948832   6618292    794840      9.93    149740    974424   3125616     18.14   1218780    331580         0
+
+06:05:48 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:50 PM     all     76.10      0.00      2.26     18.24      0.00      3.40
+
+06:05:48 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:50 PM   3997.00      0.00   3997.00      0.00      0.00    108.00      0.00
+
+06:05:48 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:50 PM   5948804   6618304    794900      9.93    149780    974424   3125616     18.14   1222804    331620         0
+
+06:05:50 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:52 PM     all     75.84      0.00      2.68     19.23      0.00      2.25
+
+06:05:50 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:52 PM   3874.00      0.00   3874.00      0.00      0.00    156.00      0.00
+
+06:05:50 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:52 PM   5940664   6610220    802896     10.03    149836    974488   3136812     18.20   1233060    331676         0
+
+06:05:52 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:54 PM     all     75.96      0.00      2.01     20.21      0.00      1.82
+
+06:05:52 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:54 PM   3742.00      0.00   3742.00      0.00      0.00    116.00      0.00
+
+06:05:52 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:54 PM   5939592   6609200    804052     10.04    149884    974360   3125560     18.14   1229752    331724         0
+
+06:05:54 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:56 PM     all     75.89      0.00      2.19     20.04      0.00      1.88
+
+06:05:54 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:56 PM   3357.00      0.00   3357.00      0.00      0.00    160.00      0.00
+
+06:05:54 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:56 PM   5939020   6608680    804576     10.05    149932    974364   3125560     18.14   1232996    331776         0
+
+06:05:56 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:05:58 PM     all     76.21      0.00      2.82     11.11      0.00      9.86
+
+06:05:56 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:05:58 PM   5613.00      0.00   5613.00      0.00      0.00    196.00      0.00
+
+06:05:56 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:05:58 PM   5930220   6599948    813248     10.16    149996    974368   3125560     18.14   1237020    331844         0
+
+06:05:58 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:00 PM     all     76.21      0.00      2.50     18.47      0.00      2.82
+
+06:05:58 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:00 PM   4272.50      0.00   4272.50      0.00      0.00    140.00      0.00
+
+06:05:58 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:00 PM   5929852   6599636    813564     10.16    150052    974368   3125560     18.14   1240596    331900         0
+
+06:06:00 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:02 PM     all     76.47      0.00      2.57     19.40      0.00      1.56
+
+06:06:00 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:02 PM   3677.50      0.00   3677.50      0.00      0.00    180.00      0.00
+
+06:06:00 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:02 PM   5919908   6589768    823444     10.29    150124    974368   3136308     18.20   1250752    331972         0
+
+06:06:02 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:04 PM     all     75.72      0.00      2.38     19.64      0.00      2.26
+
+06:06:02 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:04 PM   3621.00      0.00   3621.00      0.00      0.00    120.00      0.00
+
+06:06:02 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:04 PM   5918956   6588860    824360     10.30    150172    974368   3125564     18.14   1247640    332020         0
+
+06:06:04 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:06 PM     all     75.53      0.00      2.50     20.03      0.00      1.94
+
+06:06:04 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:06 PM   3473.00      0.00   3473.00      0.00      0.00     92.00      0.00
+
+06:06:04 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:06 PM   5912924   6582868    830364     10.37    150212    974376   3125828     18.14   1251512    332060         0
+
+06:06:06 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:08 PM     all     76.06      0.00      2.81     20.12      0.00      1.00
+
+06:06:06 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:08 PM   3460.50      0.00   3460.50      0.00      0.00    112.00      0.00
+
+06:06:06 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:08 PM   5913796   6583776    829360     10.36    150244    974452   3125900     18.14   1254704    332096         0
+
+06:06:08 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:10 PM     all     75.75      0.00      2.81     17.31      0.00      4.12
+
+06:06:08 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:10 PM   4070.50      0.00   4070.50      0.00      0.00    128.00      0.00
+
+06:06:08 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:10 PM   5905516   6575540    837652     10.46    150284    974464   3125908     18.14   1258444    332140         0
+
+06:06:10 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:12 PM     all     76.30      0.00      2.64     13.95      0.00      7.10
+
+06:06:10 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:12 PM   4878.50      0.00   4878.50      0.00      0.00    128.00      0.00
+
+06:06:10 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:12 PM   5902240   6572328    840920     10.50    150340    974400   3136596     18.20   1268472    332196         0
+
+06:06:12 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:14 PM     all     75.86      0.00      2.70     17.55      0.00      3.89
+
+06:06:12 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:14 PM   4263.50      0.00   4263.50      0.00      0.00     88.00      0.00
+
+06:06:12 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:14 PM   5907200   6577324    835876     10.44    150380    974412   3125856     18.14   1265384    332236         0
+
+06:06:14 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:16 PM     all     75.58      0.00      2.37     18.11      0.00      3.94
+
+06:06:14 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:16 PM   3852.00      0.00   3852.00      0.00      0.00    160.00      0.00
+
+06:06:14 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:16 PM   5900984   6571172    842024     10.52    150444    974420   3125748     18.14   1267940    332300         0
+
+06:06:16 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:18 PM     all     76.59      0.00      2.82     16.13      0.00      4.46
+
+06:06:16 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:18 PM   4581.50      0.00   4581.50      0.00      0.00    156.00      0.00
+
+06:06:16 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:18 PM   5899852   6570104    842956     10.53    150500    974496   3125964     18.14   1272308    332360         0
+
+06:06:18 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:20 PM     all     76.33      0.00      2.51     18.83      0.00      2.32
+
+06:06:18 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:20 PM   4193.00      0.00   4193.00      0.00      0.00    156.00      0.00
+
+06:06:18 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:20 PM   5891332   6561652    851416     10.63    150564    974500   3125976     18.14   1275804    332424         0
+
+06:06:20 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:22 PM     all     76.28      0.00      2.82     19.09      0.00      1.81
+
+06:06:20 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:22 PM   4094.50      0.00   4094.50      0.00      0.00    132.00      0.00
+
+06:06:20 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:22 PM   5881300   6551672    861400     10.76    150612    974504   3136996     18.20   1285896    332472         0
+
+06:06:22 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:24 PM     all     76.60      0.00      2.89     10.35      0.00     10.16
+
+06:06:22 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:24 PM   5630.50      0.00   5630.50      0.00      0.00    160.00      0.00
+
+06:06:22 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:24 PM   5882864   6553288    859860     10.74    150668    974444   3125916     18.14   1282680    332532         0
+
+06:06:24 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:26 PM     all     76.03      0.00      2.25     20.65      0.00      1.06
+
+06:06:24 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:26 PM   3339.50      0.00   3339.50      0.00      0.00    128.00      0.00
+
+06:06:24 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:26 PM   5879748   6550220    862964     10.78    150716    974444   3125916     18.14   1286420    332580         0
+
+06:06:26 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:28 PM     all     75.96      0.00      2.70     18.39      0.00      2.95
+
+06:06:26 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:28 PM   3742.00      0.00   3742.00      0.00      0.00    176.00      0.00
+
+06:06:26 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:28 PM   5879608   6550132    862968     10.78    150764    974512   3125980     18.14   1290280    332632         0
+
+06:06:28 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:30 PM     all     75.83      0.00      2.57     12.34      0.00      9.27
+
+06:06:28 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:30 PM   5309.00      0.50   5308.50      0.00     28.00    136.00      0.00
+
+06:06:28 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:30 PM   5871548   6542148    870936     10.88    150812    974604   3126060     18.14   1293648    332680         0
+
+06:06:30 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:32 PM     all     76.35      0.00      2.51     15.50      0.00      5.65
+
+06:06:30 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:32 PM   4560.50      0.00   4560.50      0.00      0.00    104.00      0.00
+
+06:06:30 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:32 PM   5867344   6537988    875136     10.93    150852    974540   3136744     18.20   1304204    332720         0
+
+06:06:32 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:34 PM     all     75.91      0.00      2.63     10.14      0.00     11.33
+
+06:06:32 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:34 PM   5766.50      0.00   5766.50      0.00      0.00    156.00      0.00
+
+06:06:32 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:34 PM   5868240   6538944    874252     10.92    150916    974476   3125932     18.14   1301108    332784         0
+
+06:06:34 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:36 PM     all     76.51      0.00      2.39     13.38      0.00      7.73
+
+06:06:34 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:36 PM   5000.00      0.00   5000.00      0.00      0.00     92.00      0.00
+
+06:06:34 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:36 PM   5862916   6533664    879536     10.99    150956    974476   3125932     18.14   1304616    332824         0
+
+06:06:36 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:38 PM     all     76.27      0.00      2.39     16.82      0.00      4.52
+
+06:06:36 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:38 PM   4082.50      0.00   4082.50      0.00      0.00    212.00      0.00
+
+06:06:36 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:38 PM   5863200   6534024    879076     10.98    151020    974484   3125932     18.14   1308548    332896         0
+
+06:06:38 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:40 PM     all     75.77      0.00      2.57     11.71      0.00      9.96
+
+06:06:38 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:40 PM   5501.00      0.00   5501.00      0.00      0.00    120.00      0.00
+
+06:06:38 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:40 PM   5854928   6525796    887292     11.08    151068    974548   3125996     18.14   1311980    332944         0
+
+06:06:40 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:42 PM     all     76.10      0.00      2.63     20.71      0.00      0.56
+
+06:06:40 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:42 PM   3237.00      0.00   3237.00      0.00      0.00    136.00      0.00
+
+06:06:40 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:42 PM   5840144   6511064    902112     11.27    151116    974484   3136852     18.20   1322184    332992         0
+
+06:06:42 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:44 PM     all     76.05      0.00      2.45     10.56      0.00     10.94
+
+06:06:42 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:44 PM   5697.00      0.00   5697.00      0.00      0.00    132.00      0.00
+
+06:06:42 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:44 PM   5838944   6509908    903280     11.28    151164    974484   3125932     18.14   1319064    333040         0
+
+06:06:44 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:46 PM     all     76.24      0.00      2.88     12.13      0.00      8.76
+
+06:06:44 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:46 PM   5232.50      0.00   5232.50      0.00      0.00    116.00      0.00
+
+06:06:44 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:46 PM   5835340   6506352    906852     11.33    151212    974484   3125932     18.14   1322392    333088         0
+
+06:06:46 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:48 PM     all     76.14      0.00      3.06     19.24      0.00      1.56
+
+06:06:46 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:48 PM   3705.00      0.00   3705.00      0.00      0.00    204.00      0.00
+
+06:06:46 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:48 PM   5840672   6511760    901276     11.26    151284    974552   3125996     18.14   1325784    333164         0
+
+06:06:48 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:50 PM     all     76.36      0.00      2.94     11.19      0.00      9.51
+
+06:06:48 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:50 PM   5514.00      0.00   5514.00      0.00      0.00    136.00      0.00
+
+06:06:48 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:50 PM   5846604   6517740    895400     11.18    151340    974488   3126060     18.14   1329256    333212         0
+
+06:06:50 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:52 PM     all     76.43      0.00      2.51     19.69      0.00      1.38
+
+06:06:50 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:52 PM   3405.50      0.00   3405.50      0.00      0.00    208.00      0.00
+
+06:06:50 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:52 PM   5838012   6509228    903924     11.29    151412    974492   3136556     18.20   1339468    333288         0
+
+06:06:52 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:54 PM     all     75.58      0.00      2.94     19.16      0.00      2.32
+
+06:06:52 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:54 PM   3610.50      0.00   3610.50      0.00      0.00    120.00      0.00
+
+06:06:52 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:54 PM   5888476   6559744    853432     10.66    151460    974496   3125936     18.14   1209964    333344         0
+
+06:06:54 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:56 PM     all     71.12      0.00      7.21     20.18      0.00      1.50
+
+06:06:54 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:56 PM   3796.00      0.00   3796.00      0.00      0.00 131216.00      0.00
+
+06:06:54 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:56 PM   5824856   6496212    916964     11.45    151524    974492   3125944     18.14   1337900    333408         0
+
+06:06:56 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:06:58 PM     all     66.54      0.00     13.06     18.96      0.00      1.44
+
+06:06:56 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:06:58 PM   3695.50      0.00   3695.50      0.00      0.00 131220.00      0.00
+
+06:06:56 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:06:58 PM   5761000   6432416    980732     12.25    151572    974496   3125944     18.14   1338116    333460         0
+
+06:06:58 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:00 PM     all     72.72      0.00      6.01     17.96      0.00      3.32
+
+06:06:58 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:00 PM   4087.50      0.00   4087.50      0.00      0.00     96.00      0.00
+
+06:06:58 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:00 PM   5769336   6440792    972424     12.15    151612    974496   3125944     18.14   1337864    333500         0
+
+06:07:00 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:02 PM     all     73.07      0.00      5.90     20.28      0.00      0.75
+
+06:07:00 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:02 PM   3693.00      0.00   3693.00      0.00      0.00    160.00      0.00
+
+06:07:00 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:02 PM   5883300   6554828    858272     10.72    151676    974560   3136928     18.20   1227812    333564         0
+
+06:07:02 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:04 PM     all     73.54      0.00      5.14     18.18      0.00      3.13
+
+06:07:02 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:04 PM   4138.50      0.00   4138.50      0.00      0.00    108.00      0.00
+
+06:07:02 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:04 PM   5783388   6454960    958204     11.97    151724    974560   3126008     18.14   1337992    333612         0
+
+06:07:04 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:06 PM     all     75.74      0.00      6.83     14.23      0.00      3.20
+
+06:07:04 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:06 PM   4343.78      0.00   4343.78      0.00      0.00   2893.53      0.00
+
+06:07:04 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:06 PM   5773716   6446356    950300     11.87    152128    991652   3142744     18.24   1337840    334724         0
+
+06:07:06 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:08 PM     all     73.23      0.00      5.96     13.67      0.00      7.15
+
+06:07:06 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:08 PM   4855.00      0.00   4855.00      0.00      0.00    132.00      0.00
+
+06:07:06 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:08 PM   5874088   6546776    866208     10.82    152168    975272   3142896     18.24   1235500    334768         0
+
+06:07:08 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:10 PM     all     70.22      0.00      8.28     20.13      0.00      1.38
+
+06:07:08 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:10 PM   3582.00      0.00   3582.00      0.00      0.00    120.00      0.00
+
+06:07:08 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:10 PM   5856704   6529440    883584     11.04    152216    975272   3142896     18.24   1202796    334816         0
+
+06:07:10 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:12 PM     all     73.84      0.00      4.88     17.71      0.00      3.57
+
+06:07:10 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:12 PM   3690.50      0.00   3690.50      0.00      0.00    120.00      0.00
+
+06:07:10 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:12 PM   5821420   6494208    918828     11.48    152264    975272   3170180     18.40   1249004    334864         0
+
+06:07:12 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:14 PM     all     73.25      0.00      5.26     19.61      0.00      1.88
+
+06:07:12 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:14 PM   3444.50      0.00   3444.50      0.00      0.00    172.00      0.00
+
+06:07:12 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:14 PM   5920624   6593480    819632     10.24    152336    975208   3159304     18.33   1112904    334936         0
+
+06:07:14 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:16 PM     all     76.07      0.00      2.94     16.23      0.00      4.76
+
+06:07:14 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:16 PM   3799.50      0.00   3799.50      0.00      0.00    276.00      0.00
+
+06:07:14 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:16 PM   5944128   6617052    795976      9.94    152400    975180   3182604     18.47   1121556    335000         0
+
+06:07:16 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:18 PM     all     76.04      0.00      2.82     19.57      0.00      1.57
+
+06:07:16 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:18 PM   3933.50      0.00   3933.50      0.00      0.00    148.00      0.00
+
+06:07:16 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:18 PM   5974812   6647788    764968      9.55    152448    975236   3182668     18.47   1125320    335052         0
+
+06:07:18 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:20 PM     all     76.56      0.00      3.44     14.81      0.00      5.19
+
+06:07:18 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:20 PM   4099.00      0.00   4099.00      0.00      0.00    784.00      0.00
+
+06:07:18 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:20 PM   5980480   6653568    759304      9.48    152544    975212   3177976     18.44   1128460    335148         0
+
+06:07:20 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:22 PM     all     76.46      0.00      2.51     17.77      0.00      3.26
+
+06:07:20 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:22 PM   3870.00      0.00   3870.00      0.00      0.00    148.00      0.00
+
+06:07:20 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:22 PM   5989032   6662180    750560      9.37    152592    975280   3188984     18.50   1139212    335200         0
+
+06:07:22 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:24 PM     all     75.67      0.00      3.44     19.26      0.00      1.63
+
+06:07:22 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:24 PM   3797.00      0.00   3797.00      0.00      0.00    132.00      0.00
+
+06:07:22 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:24 PM   6001604   6674796    738080      9.22    152640    975352   3159880     18.34   1130668    335248         0
+
+06:07:24 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:26 PM     all     76.01      0.00      2.83     20.85      0.00      0.31
+
+06:07:24 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:26 PM   3642.00      0.00   3642.00      0.00      0.00    100.00      0.00
+
+06:07:24 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:26 PM   6000332   6673564    739352      9.23    152680    975344   3159456     18.33   1135016    335288         0
+
+06:07:26 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:28 PM     all     76.79      0.00      2.89     19.89      0.00      0.44
+
+06:07:26 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:28 PM   3611.50      0.00   3611.50      0.00      0.00    120.00      0.00
+
+06:07:26 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:28 PM   6007312   6680596    732180      9.15    152728    975408   3159524     18.33   1138608    335336         0
+
+06:07:28 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:30 PM     all     76.10      0.00      3.25     16.90      0.00      3.75
+
+06:07:28 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:30 PM   4301.00      0.00   4301.00      0.00      0.00    152.00      0.00
+
+06:07:28 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:30 PM   6008212   6681548    731348      9.13    152776    975348   3159400     18.33   1141800    335388         0
+
+06:07:30 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:32 PM     all     76.08      0.00      2.69     18.16      0.00      3.07
+
+06:07:30 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:32 PM   3687.50      0.00   3687.50      0.00      0.00     92.00      0.00
+
+06:07:30 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:32 PM   5999892   6673264    739744      9.24    152816    975284   3170316     18.40   1152336    335428         0
+
+06:07:32 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:34 PM     all     75.97      0.00      2.45     20.51      0.00      1.07
+
+06:07:32 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:34 PM   3421.00      0.00   3421.00      0.00      0.00    128.00      0.00
+
+06:07:32 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:34 PM   6002396   6675812    737224      9.21    152864    975284   3159396     18.33   1148796    335476         0
+
+06:07:34 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:36 PM     all     75.84      0.00      2.94     11.20      0.00     10.01
+
+06:07:34 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:36 PM   5195.50      0.00   5195.50      0.00      0.00    164.00      0.00
+
+06:07:34 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:36 PM   5996628   6670096    743000      9.28    152912    975224   3159332     18.33   1152268    335528         0
+
+06:07:36 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:38 PM     all     76.43      0.00      2.95     16.47      0.00      4.15
+
+06:07:36 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:38 PM   4468.50      0.00   4468.50      0.00      0.00    144.00      0.00
+
+06:07:36 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:38 PM   6006812   6680328    732616      9.15    152960    975352   3159464     18.33   1155720    335576         0
+
+06:07:38 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:40 PM     all     76.49      0.00      2.94     11.57      0.00      9.01
+
+06:07:38 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:40 PM   5172.50      0.00   5172.50      0.00      0.00    176.00      0.00
+
+06:07:38 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:40 PM   5999472   6673056    740040      9.24    153024    975228   3159336     18.33   1158504    335644         0
+
+06:07:40 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:42 PM     all     76.38      0.00      2.58     14.57      0.00      6.47
+
+06:07:40 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:42 PM   3897.00      0.00   3897.00      0.00      0.00    176.00      0.00
+
+06:07:40 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:42 PM   5990804   6664464    748640      9.35    153096    975228   3170084     18.39   1168396    335716         0
+
+06:07:42 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:44 PM     all     75.83      0.00      2.50     18.97      0.00      2.69
+
+06:07:42 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:44 PM   3546.00      0.00   3546.00      0.00      0.00    108.00      0.00
+
+06:07:42 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:44 PM   5996560   6670256    742844      9.28    153144    975220   3159336     18.33   1166112    335756         0
+
+06:07:44 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:46 PM     all     75.80      0.00      2.01     21.44      0.00      0.75
+
+06:07:44 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:46 PM   3190.00      0.00   3190.00      0.00      0.00    116.00      0.00
+
+06:07:44 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:46 PM   5993764   6667508    745540      9.31    153184    975292   3159608     18.33   1168760    335804         0
+
+06:07:46 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:48 PM     all     76.11      0.00      2.94     19.76      0.00      1.19
+
+06:07:46 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:48 PM   3815.50      0.00   3815.50      0.00      0.00    100.00      0.00
+
+06:07:46 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:48 PM   5991864   6665652    747300      9.33    153224    975292   3159404     18.33   1172836    335844         0
+
+06:07:48 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:50 PM     all     76.08      0.00      2.82     11.21      0.00      9.89
+
+06:07:48 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:50 PM   5605.00      0.00   5605.00      0.00      0.00    192.00      0.00
+
+06:07:48 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:50 PM   5986256   6660108    752888      9.40    153280    975300   3159404     18.33   1176036    335908         0
+
+06:07:50 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:52 PM     all     76.48      0.00      2.45     18.18      0.00      2.89
+
+06:07:50 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:52 PM   3804.50      0.00   3804.50      0.00      0.00    108.00      0.00
+
+06:07:50 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:52 PM   5977612   6651512    761528      9.51    153328    975236   3170260     18.40   1186212    335956         0
+
+06:07:52 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:54 PM     all     76.22      0.00      2.45     20.51      0.00      0.82
+
+06:07:52 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:54 PM   3315.00      0.00   3315.00      0.00      0.00     96.00      0.00
+
+06:07:52 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:54 PM   5976832   6650772    762288      9.52    153368    975236   3159596     18.33   1183392    335996         0
+
+06:07:54 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:56 PM     all     76.36      0.00      2.38     19.31      0.00      1.94
+
+06:07:54 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:56 PM   4069.50      0.00   4069.50      0.00      0.00     88.00      0.00
+
+06:07:54 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:56 PM   5973316   6647288    765712      9.56    153400    975300   3159660     18.33   1186264    336028         0
+
+06:07:56 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:07:58 PM     all     76.08      0.00      2.63     18.72      0.00      2.57
+
+06:07:56 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:07:58 PM   3764.50      0.00   3764.50      0.00      0.00     96.00      0.00
+
+06:07:56 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:07:58 PM   5975716   6649736    763360      9.53    153440    975236   3159596     18.33   1190368    336068         0
+
+06:07:58 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:00 PM     all     75.52      0.00      2.62     17.43      0.00      4.43
+
+06:07:58 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:00 PM   3835.00      0.00   3835.00      0.00      0.00    128.00      0.00
+
+06:07:58 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:00 PM   5968584   6642644    770392      9.62    153480    975304   3159660     18.33   1193688    336112         0
+
+06:08:00 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:02 PM     all     76.18      0.00      2.58     17.66      0.00      3.58
+
+06:08:00 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:02 PM   3535.00      0.00   3535.00      0.00      0.00    116.00      0.00
+
+06:08:00 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:02 PM   5960872   6634972    778044      9.72    153520    975304   3170516     18.40   1204180    336152         0
+
+06:08:02 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:04 PM     all     76.21      0.00      2.44     20.79      0.00      0.56
+
+06:08:02 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:04 PM   3218.50      0.00   3218.50      0.00      0.00    132.00      0.00
+
+06:08:02 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:04 PM   5960220   6634364    778736      9.73    153560    975244   3159596     18.33   1200472    336196         0
+
+06:08:04 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:06 PM     all     76.22      0.00      2.57     17.69      0.00      3.51
+
+06:08:04 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:06 PM   4096.00      0.00   4096.00      0.00      0.00    124.00      0.00
+
+06:08:04 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:06 PM   5958304   6632496    780528      9.75    153608    975308   3159660     18.33   1204184    336244         0
+
+06:08:06 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:08 PM     all     75.95      0.00      2.62     19.99      0.00      1.44
+
+06:08:06 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:08 PM   3334.50      0.00   3334.50      0.00      0.00    144.00      0.00
+
+06:08:06 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:08 PM   5960424   6634676    778300      9.72    153664    975308   3160264     18.34   1207788    336300         0
+
+06:08:08 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:10 PM     all     75.61      0.00      2.26     21.94      0.00      0.19
+
+06:08:08 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:10 PM   2994.00      0.00   2994.00      0.00      0.00    160.00      0.00
+
+06:08:08 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:10 PM   5950608   6624916    788204      9.85    153720    975248   3159596     18.33   1211044    336360         0
+
+06:08:10 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:12 PM     all     75.84      0.00      2.63     15.08      0.00      6.45
+
+06:08:10 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:12 PM   3989.50      0.00   3989.50      0.00      0.00     76.00      0.00
+
+06:08:10 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:12 PM   5943500   6617840    795200      9.93    153752    975312   3170408     18.40   1220512    336392         0
+
+06:08:12 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:14 PM     all     75.86      0.00      2.69     20.08      0.00      1.38
+
+06:08:12 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:14 PM   3890.50      0.00   3890.50      0.00      0.00    120.00      0.00
+
+06:08:12 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:14 PM   5943468   6617864    795224      9.93    153808    975248   3159596     18.33   1218152    336448         0
+
+06:08:14 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:16 PM     all     75.80      0.00      2.19     19.81      0.00      2.19
+
+06:08:14 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:16 PM   3311.50      0.00   3311.50      0.00      0.00    116.00      0.00
+
+06:08:14 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:16 PM   5942156   6616600    796512      9.95    153856    975248   3159596     18.33   1221396    336496         0
+
+06:08:16 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:18 PM     all     76.18      0.00      2.58     14.46      0.00      6.79
+
+06:08:16 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:18 PM   4417.50      0.00   4417.50      0.00      0.00    140.00      0.00
+
+06:08:16 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:18 PM   5940404   6614908    798160      9.97    153904    975252   3159596     18.33   1225364    336548         0
+
+06:08:18 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:20 PM     all     76.16      0.00      2.38     19.26      0.00      2.20
+
+06:08:18 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:20 PM   3874.50      0.00   3874.50      0.00      0.00    124.00      0.00
+
+06:08:18 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:20 PM   5934680   6609224    803884     10.04    153944    975256   3159596     18.33   1228936    336592         0
+
+06:08:20 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:22 PM     all     76.12      0.00      2.69     20.00      0.00      1.19
+
+06:08:20 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:22 PM   3274.50      0.00   3274.50      0.00      0.00    100.00      0.00
+
+06:08:20 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:22 PM   5929216   6603800    809288     10.11    153984    975256   3170472     18.40   1239200    336632         0
+
+06:08:22 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:24 PM     all     76.49      0.00      2.45     18.67      0.00      2.39
+
+06:08:22 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:24 PM   3787.50      0.00   3787.50      0.00      0.00    136.00      0.00
+
+06:08:22 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:24 PM   5928940   6603572    809384     10.11    154032    975384   3159724     18.33   1235848    336680         0
+
+06:08:24 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:26 PM     all     75.95      0.00      2.25     21.54      0.00      0.25
+
+06:08:24 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:26 PM   3206.50      0.00   3206.50      0.00      0.00    120.00      0.00
+
+06:08:24 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:26 PM   5918236   6592916    820164     10.24    154080    975256   3159596     18.33   1239572    336728         0
+
+06:08:26 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:28 PM     all     76.02      0.00      2.88     16.59      0.00      4.51
+
+06:08:26 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:28 PM   4173.50      0.00   4173.50      0.00      0.00    164.00      0.00
+
+06:08:26 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:28 PM   5916968   6591716    821188     10.26    154144    975384   3159732     18.33   1243000    336792         0
+
+06:08:28 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:30 PM     all     76.00      0.00      2.44     20.18      0.00      1.38
+
+06:08:28 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:30 PM   3642.50      0.00   3642.50      0.00      0.00    108.00      0.00
+
+06:08:28 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:30 PM   5911564   6586356    826704     10.33    154184    975260   3159604     18.33   1246360    336836         0
+
+06:08:30 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:32 PM     all     76.24      0.00      2.45     19.50      0.00      1.82
+
+06:08:30 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:32 PM   3636.50      0.00   3636.50      0.00      0.00    116.00      0.00
+
+06:08:30 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:32 PM   5902224   6577068    835976     10.44    154232    975260   3168276     18.38   1256164    336884         0
+
+06:08:32 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:34 PM     all     76.10      0.00      2.63     14.08      0.00      7.20
+
+06:08:32 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:34 PM   4870.00      0.00   4870.00      0.00      0.00    280.00      0.00
+
+06:08:32 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:34 PM   5899040   6573988    839012     10.48    154336    975328   3159676     18.33   1254004    336992         0
+
+06:08:34 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:36 PM     all     76.07      0.00      2.51     13.00      0.00      8.42
+
+06:08:34 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:36 PM   5292.00      0.00   5292.00      0.00      0.00    108.00      0.00
+
+06:08:34 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:36 PM   5893400   6568392    844688     10.55    154384    975264   3159612     18.33   1257792    337036         0
+
+06:08:36 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:38 PM     all     76.74      0.00      3.38     10.51      0.00      9.38
+
+06:08:36 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:38 PM   5318.50      0.00   5318.50      0.00      0.00    112.00      0.00
+
+06:08:36 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:38 PM   5898336   6573380    839648     10.49    154432    975264   3159616     18.33   1260804    337088         0
+
+06:08:38 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:40 PM     all     76.22      0.00      2.51     19.32      0.00      1.94
+
+06:08:38 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:40 PM   3770.50      0.00   3770.50      0.00      0.00    120.00      0.00
+
+06:08:38 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:40 PM   5895820   6570908    842164     10.52    154472    975268   3159616     18.33   1264372    337132         0
+
+06:08:40 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:42 PM     all     76.55      0.00      2.51     19.75      0.00      1.19
+
+06:08:40 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:42 PM   3471.50      0.00   3471.50      0.00      0.00    140.00      0.00
+
+06:08:40 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:42 PM   5887840   6562988    850096     10.62    154528    975268   3170364     18.40   1274840    337188         0
+
+06:08:42 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:44 PM     all     76.55      0.00      2.26     19.50      0.00      1.69
+
+06:08:42 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:44 PM   3466.50      0.00   3466.50      0.00      0.00    116.00      0.00
+
+06:08:42 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:44 PM   5886532   6561728    851368     10.63    154576    975268   3159680     18.33   1271236    337236         0
+
+06:08:44 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:46 PM     all     76.32      0.00      2.45     18.28      0.00      2.95
+
+06:08:44 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:46 PM   4155.00      0.00   4155.00      0.00      0.00    100.00      0.00
+
+06:08:44 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:46 PM   5882072   6557308    855708     10.69    154616    975332   3159680     18.33   1274900    337276         0
+
+06:08:46 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:48 PM     all     76.38      0.00      2.81     17.56      0.00      3.25
+
+06:08:46 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:48 PM   3881.00      0.00   3881.00      0.00      0.00    156.00      0.00
+
+06:08:46 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:48 PM   5881528   6556816    856048     10.69    154664    975400   3159744     18.33   1278448    337328         0
+
+06:08:48 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:50 PM     all     76.35      0.00      2.32     20.08      0.00      1.25
+
+06:08:48 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:50 PM   3739.00      0.00   3739.00      0.00      0.00    160.00      0.00
+
+06:08:48 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:50 PM   5878752   6554100    858968     10.73    154720    975276   3159616     18.33   1281832    337388         0
+
+06:08:50 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:52 PM     all     76.38      0.00      2.57     19.67      0.00      1.38
+
+06:08:50 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:52 PM   3317.00      0.00   3317.00      0.00      0.00    140.00      0.00
+
+06:08:50 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:52 PM   5868008   6543416    869676     10.86    154776    975276   3170536     18.40   1291956    337444         0
+
+06:08:52 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:54 PM     all     76.00      0.00      2.57     15.79      0.00      5.64
+
+06:08:52 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:54 PM   4687.00      0.00   4687.00      0.00      0.00    160.00      0.00
+
+06:08:52 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:54 PM   5872000   6547464    865616     10.81    154840    975268   3160628     18.34   1288848    337500         0
+
+06:08:54 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:56 PM     all     76.15      0.00      2.20     14.35      0.00      7.30
+
+06:08:54 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:56 PM   4939.00      0.00   4939.00      0.00      0.00    112.00      0.00
+
+06:08:54 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:56 PM   5861872   6537392    875636     10.94    154888    975340   3159680     18.33   1292272    337556         0
+
+06:08:56 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:08:58 PM     all     75.88      0.00      3.00     19.00      0.00      2.12
+
+06:08:56 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:08:58 PM   3949.00      0.00   3949.00      0.00      0.00    128.00      0.00
+
+06:08:56 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:08:58 PM   5865804   6541372    871600     10.89    154936    975340   3159680     18.33   1296096    337604         0
+
+06:08:58 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:09:00 PM     all     75.81      0.00      2.69     19.81      0.00      1.69
+
+06:08:58 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:09:00 PM   3459.00      0.00   3459.00      0.00      0.00     92.00      0.00
+
+06:08:58 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:09:00 PM   5858612   6534224    878780     10.98    154976    975340   3159680     18.33   1299212    337644         0
+
+06:09:00 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:09:02 PM     all     76.19      0.00      2.63     16.85      0.00      4.32
+
+06:09:00 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:09:02 PM   4075.00      0.00   4075.00      0.00      0.00    208.00      0.00
+
+06:09:00 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:09:02 PM   5849820   6525500    887576     11.09    155032    975284   3170364     18.40   1309456    337708         0
+
+06:09:02 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:09:04 PM     all     76.39      0.00      2.69     17.35      0.00      3.57
+
+06:09:02 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:09:04 PM   4320.00      0.00   4320.00      0.00      0.00     92.00      0.00
+
+06:09:02 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:09:04 PM   5849192   6524908    888120     11.09    155072    975284   3159616     18.33   1306192    337748         0
+
+06:09:04 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:09:06 PM     all     76.13      0.00      2.39     19.10      0.00      2.39
+
+06:09:04 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:09:06 PM   3696.00      0.00   3696.00      0.00      0.00    108.00      0.00
+
+06:09:04 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:09:06 PM   5848456   6524220    888700     11.10    155120    975412   3159744     18.33   1309660    337796         0
+
+06:09:06 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:09:08 PM     all     75.84      0.00      3.00     18.09      0.00      3.07
+
+06:09:06 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:09:08 PM   4190.00      0.00   4190.00      0.00      0.00    172.00      0.00
+
+06:09:06 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:09:08 PM   5851120   6526948    885956     11.07    155184    975348   3159680     18.33   1312908    337860         0
+
+06:09:08 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:09:10 PM     all     76.21      0.00      2.26     19.65      0.00      1.88
+
+06:09:08 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:09:10 PM   3984.00      0.00   3984.00      0.00      0.00     76.00      0.00
+
+06:09:08 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:09:10 PM   5846256   6522116    890932     11.13    155216    975284   3159616     18.33   1316440    337892         0
+
+06:09:10 PM     CPU     %user     %nice   %system   %iowait    %steal     %idle
+06:09:12 PM     all     76.13      0.00      2.76     19.60      0.00      1.51
+
+06:09:10 PM       tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+06:09:12 PM   3598.00      0.00   3598.00      0.00      0.00    124.00      0.00
+
+06:09:10 PM kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+06:09:12 PM   5967976   6643884    769148      9.61    155256    975288   3116296     18.08   1185792    337936         0
+
+Average:        CPU     %user     %nice   %system   %iowait    %steal     %idle
+Average:        all     75.59      0.00      3.13     17.30      0.00      3.98
+
+Average:          tps      rtps      wtps      dtps   bread/s   bwrtn/s   bdscd/s
+Average:      4048.40      0.03   4048.37      0.00      0.56   8020.72      0.00
+
+Average:    kbmemfree   kbavail kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+Average:      5932998   6604421    808603     10.10    151347    974889   3142232     18.23   1220027    333511         0
